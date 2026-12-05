@@ -217,7 +217,18 @@
     var ul = document.getElementById("personalList");
     clear(ul);
     t("personal.items").forEach(function (i) {
-      ul.appendChild(el("li", {}, [el("strong", { text: i[0] }), el("span", { text: i[1] })]));
+      var card = el("li", { class: "pcard", tabindex: "0", "aria-expanded": "false" }, [
+        el("strong", { text: i[0] }),
+        el("span", { class: "pcard-sign", "aria-hidden": "true" }),
+        el("span", { class: "pcard-desc", text: i[1] })
+      ]);
+      function toggle() {
+        var o = card.classList.toggle("open");
+        card.setAttribute("aria-expanded", String(o));
+      }
+      card.addEventListener("click", toggle);
+      card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+      ul.appendChild(card);
     });
   }
 
