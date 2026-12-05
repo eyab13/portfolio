@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eya Ben Della | Digital solutions, MES and LIMS Technical Project Manager</title>
+  <meta name="description" content="Technical Project Manager with 4+ years delivering MES, QMES and LIMS platforms for industrial and laboratory clients across 5+ countries. Open to contracts in Dubai and the UAE.">
+  <meta name="theme-color" content="#101B26">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eya Ben Della | Technical Project Manager">
+  <meta property="og:description" content="I connect factory and laboratory floors, so every batch can be traced. MES, QMES and LIMS delivery across 5+ countries.">
+  <!-- After deploying, add: <meta property="og:url" content="https://YOUR-DOMAIN"> and <meta property="og:image" content="https://YOUR-DOMAIN/assets/img/og.png"> -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Eya Ben Della">
+      <span class="brand-mark" aria-hidden="true">EB</span>
+      <span class="brand-name">Eya Ben Della</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#ai" data-i18n="nav.ai">AI</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:nav.menu" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1 id="heroTitle" data-i18n="hero.title"></h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <p class="avail"><span class="dot dot-ok" aria-hidden="true"></span><span data-i18n="hero.availability"></span></p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#work" data-i18n="hero.ctaWork"></a>
+          <a class="btn btn-line" href="#contact" data-i18n="hero.ctaContact"></a>
+          <a class="link-quiet" id="heroCv" href="#" download data-i18n="hero.ctaCv"></a>
+        </div>
+      </div>
+
+      <aside class="board" aria-labelledby="boardTitle">
+        <div class="board-head">
+          <h2 id="boardTitle" data-i18n="board.title"></h2>
+        </div>
+        <div class="board-cols" aria-hidden="true">
+          <span data-i18n="board.cols.site"></span>
+          <span data-i18n="board.cols.client"></span>
+          <span data-i18n="board.cols.system"></span>
+        </div>
+        <ul class="board-rows" id="boardRows"></ul>
+        <p class="board-note" data-i18n="board.note"></p>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head"><h2 data-i18n="about.title"></h2></div>
+      <div class="section-body about">
+        <figure class="portrait" id="portrait">
+          <img id="portraitImg" src="assets/img/eya.jpg" alt="" width="480" height="600">
+          <div class="portrait-fallback" aria-hidden="true">EB</div>
+        </figure>
+        <div class="about-text">
+          <p class="big" data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <h3 data-i18n="about.factsTitle"></h3>
+          <dl class="facts" id="facts"></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRENGTHS -->
+    <section class="section" id="strengths">
+      <div class="section-head">
+        <h2 data-i18n="strengths.title"></h2>
+        <p data-i18n="strengths.lead"></p>
+      </div>
+      <dl class="section-body skills strengths" id="strengthList"></dl>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="section" id="results">
+      <div class="section-head">
+        <h2 data-i18n="results.title"></h2>
+        <p data-i18n="results.lead"></p>
+      </div>
+      <ul class="section-body results" id="results-list"></ul>
+    </section>
+
+    <!-- AI -->
+    <section class="section" id="ai">
+      <div class="section-head">
+        <h2 data-i18n="ai.title"></h2>
+        <p data-i18n="ai.lead"></p>
+      </div>
+      <div class="section-body">
+        <dl class="skills" id="aiList"></dl>
+        <h3 class="sub" data-i18n="ai.processTitle"></h3>
+        <ol class="steps" id="aiSteps"></ol>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2 data-i18n="work.title"></h2>
+        <p data-i18n="work.lead"></p>
+      </div>
+      <div class="section-body">
+        <figure class="flow" id="flow" aria-labelledby="flowTitle"></figure>
+        <div class="chips" id="filters" role="group"></div>
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head"><h2 data-i18n="experience.title"></h2></div>
+      <ol class="section-body timeline" id="timeline"></ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head"><h2 data-i18n="skills.title"></h2></div>
+      <dl class="section-body skills" id="skillList"></dl>
+    </section>
+
+    <!-- PERSONAL -->
+    <section class="section" id="personal">
+      <div class="section-head">
+        <h2 data-i18n="personal.title"></h2>
+        <p data-i18n="personal.lead"></p>
+      </div>
+      <ul class="section-body personal" id="personalList"></ul>
+    </section>
+
+    <!-- MORE -->
+    <section class="section" id="more">
+      <div class="section-head"><h2 data-i18n="more.title"></h2></div>
+      <div class="section-body more" id="moreList"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-wrap" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-band">
+        <div class="cb-copy">
+          <h2 id="contactTitle"><span data-i18n="contact.title1"></span> <span class="cb-accent" data-i18n="contact.title2"></span></h2>
+          <p data-i18n="contact.lead"></p>
+          <a class="btn btn-light" id="cvBtn" href="#" download data-i18n="contact.cv"></a>
+        </div>
+        <ul class="cb-list" id="contactLinks"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Eya Ben Della. <span data-i18n="footer.rights"></span></p>
+    <a href="#top" data-i18n="footer.top"></a>
+  </footer>
+
+  <noscript><p style="padding:24px">This portfolio needs JavaScript to display its content. Please enable it, or open the CV PDFs in assets/cv.</p></noscript>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
