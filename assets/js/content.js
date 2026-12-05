@@ -27,7 +27,7 @@ window.I18N = {
     hero: {
       title: "An expert who helps you digitalise your work, solve your problems and turn them into digital solutions that help you grow in an AI world.",
       lead: "I'm Eya, a Technical Project Manager and former full-stack developer. 4+ years delivering MES and LIMS platforms, connecting them with ERP and making sure they follow ISO standards, for national and international large-scale clients in the manufacturing, food and pharmaceutical industries in 5+ countries.",
-      availability: "Based in Tunisia. Open to contracts in Dubai and across the UAE.",
+      availability: "Based in Tunisia, open to relocate, open to work remotely.",
       ctaWork: "See my work",
       ctaContact: "Get in touch",
       ctaCv: "Download CV"
@@ -37,7 +37,7 @@ window.I18N = {
       cols: { site: "Site", client: "Clients", system: "System" },
       status: "Deployed",
       rows: [
-        { site: "Tunisia", client: "A major regional FMCG producer, national automotive manufacturing units, TTI Elecsa", system: "QMES (MES)" },
+        { site: "Tunisia", client: "A major regional FMCG producer, national automotive manufacturing units, an industrial electrical manufacturing client", system: "QMES (MES)" },
         { site: "Tunisia", client: "A premier dry-food manufacturer, an agri-food technical institute, regional pharmaceutical producers", system: "QLABO (LIMS)" },
         { site: "France", client: "International automotive client", system: "QMES (MES)" },
         { site: "China", client: "International automotive client", system: "QMES (MES)" },
@@ -52,18 +52,18 @@ window.I18N = {
       p2: "Today I run projects end to end. I gather requirements, turn them into technical plans, coordinate a team of 10+, and stay with the client through deployment and support. I work in Arabic, French, English and Spanish with clients in Europe, Africa, Asia and Latin America.",
       factsTitle: "At a glance",
       facts: [
-        ["Current role", "Technical Project Manager, BQUBE ITS (since Nov 2025)"],
+        ["Current role", "Technical Project Manager, BQUBE ITS"],
         ["Experience", "4+ years in industrial software delivery"],
-        ["Focus", "MES / QMES, LIMS / QLABO, ERP integration, Industry 4.0, AI-assisted delivery"],
+        ["Focus", "MES / QMES, LIMS / QLABO, ERP integration, Industry 4.0, AI proficiency and automation, Customer success and engagement"],
         ["Education", "Bachelor in Computer Science Engineering and Information Systems, Faculty of Sciences of Tunis"],
         ["Languages", "Arabic (native), French (C1), English (C1), Spanish (conversational)"],
-        ["Location", "Tunisia, open to relocating to Dubai"]
+        ["Location", "Tunisia, open to relocate, open to work remotely"]
       ],
       photoAlt: "Portrait of Eya Ben Della"
     },
     strengths: {
       title: "What I bring",
-      lead: "The qualities clients and teams count on.",
+      lead: "The qualities that will help take your team and your company to the next level.",
       items: [
         ["Leadership", "I started my leadership journey early, as a team leader in AIESEC. Today I make an impact with my professional team of 10+ members and interns."],
         ["Organisation", "Structured task allocation, clear priorities and early removal of blockers took our average task delivery time from 3–7 days to 1–3 days."],
@@ -145,7 +145,7 @@ window.I18N = {
           ]
         },
         {
-          id: "tti", tags: ["mes", "integration"], client: "TTI Elecsa", period: "2025 to present",
+          id: "tti", tags: ["mes", "integration"], client: "Industrial Electrical Manufacturing Client", period: "2025 to present",
           title: "MES with ERP integration (SRA ERP and Sage)",
           summary: "A manufacturing execution system connected by REST APIs to the company's ERP and accounting systems.",
           points: [
@@ -289,16 +289,17 @@ window.I18N = {
     },
     personal: {
       title: "Get to know me",
-      lead: "A little about who I am outside of work.",
+      lead: "A little about who I am outside of work. Hover over or tap a card to read more.",
       items: [
-        ["Good deeds", "I'm active in good deeds and community work."],
-        ["Books", "I like to read books."],
-        ["Sports", "I practise sports."],
-        ["Freelance, 2020 to 2022", "I did freelance work teaching how to use Canva and how to lead a team."]
+        ["Community Philanthropy", "Volunteering and organizing local initiatives to drive positive community impact."],
+        ["Fitness & Equestrianism", "Strength training, cardio conditioning, and occasional horseback riding."],
+        ["Reading", "Avid reader of psychological thrillers and contemporary fiction (favorite authors include Freida McFadden, Colleen Hoover, and Alex Michaelides)."],
+        ["Culinary Arts", "Exploring diverse cuisines and home cooking."],
+        ["Freelance Instructor & Workshop Facilitator", "2020 to 2022. Delivered tailored training sessions in English communication, Canva graphic design, leadership, and team management."]
       ]
     },
     contact: {
-      title1: "Ready to digitalise", title2: "your work?",
+      title1: "Hiring for your team?", title2: "I'd love to connect.",
       lead: "I'm looking for contract roles in Dubai and the UAE, and I'm happy to start remotely from Tunisia. Send me a message and I'll reply within a day.",
       email: "Email", phone: "Phone", whatsapp: "WhatsApp", linkedin: "LinkedIn", linkedinValue: "Eya Ben Della", github: "GitHub", cv: "Download CV",
       mailSubject: "Opportunity for Eya"
@@ -316,7 +317,7 @@ window.I18N = {
     hero: {
       title: "Une experte qui vous aide à digitaliser votre travail, résoudre vos problèmes et les transformer en solutions numériques pour grandir dans un monde d'IA.",
       lead: "Je suis Eya, cheffe de projet technique et ancienne développeuse full-stack. Plus de 4 ans à livrer des plateformes MES et LIMS, à les connecter à l'ERP et à garantir leur conformité aux normes ISO, pour de grands clients nationaux et internationaux des secteurs industriel, agroalimentaire et pharmaceutique, dans plus de 5 pays.",
-      availability: "Basée en Tunisie. Ouverte aux missions à Dubaï et aux Émirats arabes unis.",
+      availability: "Basée en Tunisie, ouverte à la relocalisation, ouverte au travail à distance.",
       ctaWork: "Voir mes projets",
       ctaContact: "Me contacter",
       ctaCv: "Télécharger le CV"
@@ -326,7 +327,7 @@ window.I18N = {
       cols: { site: "Site", client: "Clients", system: "Système" },
       status: "Déployé",
       rows: [
-        { site: "Tunisie", client: "Un grand producteur régional de produits de grande consommation, des unités automobiles nationales, TTI Elecsa", system: "QMES (MES)" },
+        { site: "Tunisie", client: "Un grand producteur régional de produits de grande consommation, des unités automobiles nationales, un client industriel de fabrication électrique", system: "QMES (MES)" },
         { site: "Tunisie", client: "Un fabricant tunisien de référence en produits secs, un institut technique agroalimentaire, des producteurs pharmaceutiques régionaux", system: "QLABO (LIMS)" },
         { site: "France", client: "Client automobile international", system: "QMES (MES)" },
         { site: "Chine", client: "Client automobile international", system: "QMES (MES)" },
@@ -341,18 +342,18 @@ window.I18N = {
       p2: "Aujourd'hui, je pilote les projets de bout en bout. Je recueille les besoins, je les traduis en plans techniques, je coordonne une équipe de plus de 10 personnes et j'accompagne le client jusqu'au déploiement et au support. Je travaille en arabe, français, anglais et espagnol avec des clients en Europe, en Afrique, en Asie et en Amérique latine.",
       factsTitle: "En bref",
       facts: [
-        ["Poste actuel", "Cheffe de projet technique, BQUBE ITS (depuis nov. 2025)"],
+        ["Poste actuel", "Cheffe de projet technique, BQUBE ITS"],
         ["Expérience", "Plus de 4 ans en livraison de logiciels industriels"],
-        ["Domaines", "MES / QMES, LIMS / QLABO, intégration ERP, Industrie 4.0, livraison assistée par IA"],
+        ["Domaines", "MES / QMES, LIMS / QLABO, intégration ERP, Industrie 4.0, maîtrise de l'IA et automatisation, succès et engagement client"],
         ["Formation", "Licence en génie logiciel et systèmes d'information, Faculté des Sciences de Tunis"],
         ["Langues", "Arabe (maternelle), français (C1), anglais (C1), espagnol (conversationnel)"],
-        ["Localisation", "Tunisie, prête à s'installer à Dubaï"]
+        ["Localisation", "Tunisie, ouverte à la relocalisation, ouverte au travail à distance"]
       ],
       photoAlt: "Portrait d'Eya Ben Della"
     },
     strengths: {
       title: "Ce que j'apporte",
-      lead: "Les qualités sur lesquelles clients et équipes comptent.",
+      lead: "Les qualités qui aideront votre équipe et votre entreprise à passer au niveau supérieur.",
       items: [
         ["Leadership", "J'ai commencé tôt mon parcours de leadership, comme team leader à AIESEC. Aujourd'hui, j'ai de l'impact avec mon équipe professionnelle de plus de 10 membres et stagiaires."],
         ["Organisation", "Une répartition structurée des tâches, des priorités claires et la levée rapide des blocages ont ramené notre délai moyen par tâche de 3–7 jours à 1–3 jours."],
@@ -434,7 +435,7 @@ window.I18N = {
           ]
         },
         {
-          id: "tti", tags: ["mes", "integration"], client: "TTI Elecsa", period: "2025 à aujourd'hui",
+          id: "tti", tags: ["mes", "integration"], client: "Client industriel de fabrication électrique", period: "2025 à aujourd'hui",
           title: "MES avec intégration ERP (SRA ERP et Sage)",
           summary: "Un système d'exécution de la production relié par API REST à l'ERP et au logiciel de gestion de l'entreprise.",
           points: [
@@ -578,16 +579,17 @@ window.I18N = {
     },
     personal: {
       title: "Faire ma connaissance",
-      lead: "Un peu de moi en dehors du travail.",
+      lead: "Un peu de moi en dehors du travail. Survolez ou touchez une carte pour en savoir plus.",
       items: [
-        ["Bonnes actions", "Je suis active dans les bonnes actions et l'engagement solidaire."],
-        ["Lecture", "J'aime lire."],
-        ["Sport", "Je pratique du sport."],
-        ["Freelance, 2020 à 2022", "J'ai fait du freelance en formant à l'utilisation de Canva et à la façon de diriger une équipe."]
+        ["Philanthropie communautaire", "Bénévolat et organisation d'initiatives locales pour un impact positif sur la communauté."],
+        ["Fitness et équitation", "Musculation, cardio et équitation à l'occasion."],
+        ["Lecture", "Lectrice assidue de thrillers psychologiques et de fiction contemporaine (parmi mes autrices et auteurs préférés : Freida McFadden, Colleen Hoover et Alex Michaelides)."],
+        ["Arts culinaires", "Découverte de cuisines variées et cuisine à la maison."],
+        ["Formatrice freelance et animatrice d'ateliers", "2020 à 2022. Animation de sessions de formation sur mesure en communication en anglais, design graphique avec Canva, leadership et gestion d'équipe."]
       ]
     },
     contact: {
-      title1: "Prêt à digitaliser", title2: "votre travail ?",
+      title1: "Vous recrutez pour votre équipe ?", title2: "Ce serait un plaisir d'échanger.",
       lead: "Je cherche des missions à Dubaï et aux Émirats, et je peux démarrer à distance depuis la Tunisie. Envoyez-moi un message, je réponds sous un jour.",
       email: "E-mail", phone: "Téléphone", whatsapp: "WhatsApp", linkedin: "LinkedIn", linkedinValue: "Eya Ben Della", github: "GitHub", cv: "Télécharger le CV",
       mailSubject: "Opportunité pour Eya"
